@@ -1,0 +1,120 @@
+.blue-right-text {
+    font-size: 70px;
+    text-align: center;
+    color: brown;
+    background-color: cornsilk;
+    border: 50px;
+    width: 200px;
+    border-style: groove;
+    border-color: blue;
+    box-shadow: 0px 0px 10px 10px red;
+}
+
+#boX {
+    background-color: darkolivegreen;
+}
+
+#box {
+    background-color: chartreuse;
+    color: brown;
+    border-style: dotted;
+    border-color: darkorange;
+    border-width: 20px;
+}
+
+#bg-dark-red {
+    background-color: crimson;
+}
+
+.h1-class {
+    color: blue;
+}
+
+.h1-class {
+    color: yellow;
+}
+
+#font-cursive {
+    font-family: cursive;
+}
+
+#font-cursive {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#h3 {
+    color: blue;   
+}
+
+.box{
+    height: 1000px;
+    width: 1000px;
+    background-color: blue;
+    color: chartreuse;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    
+}
+
+.first{
+    background-color: cornflowerblue;
+    height: 300px;
+    width: 300px;
+    display: flex;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-style: groove;
+}
+
+.second{
+     background-color: yellow;
+    height: 300px;
+    width: 300px;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-style: double;
+}
+
+.third{
+     background-color: red;
+    height: 300px;
+    width: 300px;
+    color: blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-style: dotted;
+}
+
+.box-cont{
+    display: flex;
+    gap: 15px;
+}
+
+.Fouth{
+    background-color: deeppink;
+    height: 300px;
+    width: 300px;
+    border-style: hidden;
+}
+
+.Fifth{
+    background-color: deepskyblue;
+    height: 300px;
+    width: 300px;
+    border-radius: 40px;
+}
+
+.six{
+    background-color: gold;
+    height: 300px;
+    width: 300px;
+    /* border-color: blue; */
+    border-style:ridge
+}
+
+
+.box-cont2{
+    display: flex;
+    gap: 15px;
+    padding-top: 15px;
+}
